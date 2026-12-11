@@ -354,7 +354,7 @@ SetPasswordShown (NSTextField *field, BOOL shown)
 
 - (void)openHelp:(id)sender
 {
-  [[NSWorkspace sharedWorkspace] launchApplication:NSLocalizedString(@"Help", nil)];
+  [[NSWorkspace sharedWorkspace] launchApplication:@"Help"];
 }
 
 - (void)skipToEnd:(id)sender
