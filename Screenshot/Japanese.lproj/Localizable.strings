@@ -1,0 +1,120 @@
+/* Screenshot/SSController.m:228, Screenshot/SSController.m:722 */
+"Desktop" = "デスクトップ";
+
+/* Screenshot/SSController.m:257, Screenshot/SSController.m:1015 */
+"Screenshot" = "スクリーンショット";
+
+/* Screenshot/SSController.m:258, Screenshot/SSController.m:262, Screenshot/SSToolbar.m:237 */
+"Capture" = "撮影";
+
+/* Screenshot/SSController.m:260 */
+"Info..." = "情報...";
+
+/* Screenshot/SSController.m:264 */
+"Screen" = "画面";
+
+/* Screenshot/SSController.m:266 */
+"Selection" = "選択範囲";
+
+/* Screenshot/SSController.m:268 */
+"Window" = "ウインドウ";
+
+/* Screenshot/SSController.m:270 */
+"Show Toolbar" = "ツールバーを表示";
+
+/* Screenshot/SSController.m:273 */
+"Stop Recording" = "録画を停止";
+
+/* Screenshot/SSController.m:275 */
+"Hide" = "隠す";
+
+/* Screenshot/SSController.m:276 */
+"Quit" = "終了";
+
+/* Screenshot/SSController.m:711, Screenshot/SSController.m:756, Screenshot/SSToolbar.m:290 */
+"Options" = "オプション";
+
+/* Screenshot/SSController.m:721 */
+"Save to" = "保存先";
+
+/* Screenshot/SSController.m:724 */
+"Documents" = "書類";
+
+/* Screenshot/SSController.m:726 */
+"Clipboard" = "クリップボード";
+
+/* Screenshot/SSController.m:732 */
+"Other Folder..." = "その他のフォルダ...";
+
+/* Screenshot/SSController.m:735 */
+"Timer" = "タイマー";
+
+/* Screenshot/SSController.m:736 */
+"None" = "なし";
+
+/* Screenshot/SSController.m:738 */
+"5 Seconds" = "5 秒";
+
+/* Screenshot/SSController.m:740 */
+"10 Seconds" = "10 秒";
+
+/* Screenshot/SSController.m:743 */
+"Recording" = "収録";
+
+/* Screenshot/SSController.m:744 */
+"Microphone: None" = "マイク: なし";
+
+/* Screenshot/SSController.m:751 */
+"Microphone: %s" = "マイク: %s";
+
+/* Screenshot/SSController.m:757 */
+"Show the Pointer" = "ポインタを表示";
+
+/* Screenshot/SSController.m:760 */
+"Show the Thumbnail" = "サムネールを表示";
+
+/* Screenshot/SSController.m:763 */
+"Remember the Last Selection" = "最後の選択範囲を記憶";
+
+/* Screenshot/SSController.m:768 */
+"Screenshot Help" = "スクリーンショット ヘルプ";
+
+/* Screenshot/SSController.m:794 */
+"Save Screenshots To" = "スクリーンショットの保存先";
+
+/* Screenshot/SSController.m:802 */
+"Other" = "その他";
+
+/* Screenshot/SSController.m:925 */
+"Screen recording isn't allowed for Screenshot." = "スクリーンショットには画面収録が許可されていません。";
+
+/* Screenshot/SSController.m:957, Screenshot/SSController.m:980 */
+"The screenshot couldn't be taken" = "スクリーンショットを撮れませんでした";
+
+/* Screenshot/SSController.m:990 */
+"Copied to the clipboard" = "クリップボードにコピーしました";
+
+/* Screenshot/SSController.m:996 */
+"Screenshot " = "スクリーンショット ";
+
+/* Screenshot/SSController.m:1000 */
+"The screenshot couldn't be saved" = "スクリーンショットを保存できませんでした";
+
+/* Screenshot/SSController.m:1003 */
+"Saved to %@ · drag it into a document, or click to open" = "%@ に保存しました · 書類にドラッグするか、クリックして開きます";
+
+/* Screenshot/SSController.m:1097, Screenshot/SSController.m:1164 */
+"The recording couldn't start" = "録画を開始できませんでした";
+
+/* Screenshot/SSController.m:1141 */
+"Screen Recording " = "画面収録 ";
+
+/* Screenshot/SSController.m:1227 */
+"The recording couldn't be saved" = "録画を保存できませんでした";
+
+/* Screenshot/SSToolbar.m:236 */
+"Stop" = "停止";
+
+/* Screenshot/SSToolbar.m:237 */
+"Record" = "録画";
+
