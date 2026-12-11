@@ -1004,7 +1004,8 @@ DSParseTime (NSString *text)
       [field setTarget:self];
       [field setAction:@selector (setScheduleFrom:)];
       [view addSubview:field];
-      [view addSubview:DSLabel (NSMakeRect (x + 72, y + 1, 24, 20), @"to", nil)];
+      [view addSubview:DSLabel (NSMakeRect (x + 72, y + 1, 24, 20),
+                                NSLocalizedString(@"to", @"Night Shift: From 22:00 to 07:00"), nil)];
       field = AUTORELEASE ([[NSTextField alloc]
                              initWithFrame:NSMakeRect (x + 100, y, 64, DSPopupHeight)]);
       [field setStringValue:to];

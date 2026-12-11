@@ -118,3 +118,5 @@
 /* Screenshot/SSToolbar.m:237 */
 "Record" = "Record";
 
+/* SSController.m: strftime format of the date in a file name */
+"%Y-%m-%d at %H.%M.%S" = "%Y-%m-%d at %H.%M.%S";
