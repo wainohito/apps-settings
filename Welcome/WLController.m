@@ -314,7 +314,7 @@ WLLabel (NSRect frame, NSString *text, CGFloat size, BOOL bold, BOOL dim)
 
 - (void)openHelp:(id)sender
 {
-  [[NSWorkspace sharedWorkspace] launchApplication:NSLocalizedString(@"Help", nil)];
+  [[NSWorkspace sharedWorkspace] launchApplication:@"Help"];
 }
 
 - (void)skipToEnd:(id)sender
