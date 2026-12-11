@@ -169,6 +169,8 @@
 /* Displays/DSController.m:999 */
 "From:" = "From:";
 
+"to" = "to";
+
 /* Displays/DSController.m:1016 */
 "24-hour time" = "24-hour time";
 

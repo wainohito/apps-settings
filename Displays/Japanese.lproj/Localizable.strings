@@ -167,7 +167,9 @@
 "Scheduled" = "スケジュール";
 
 /* Displays/DSController.m:999 */
-"From:" = "元:";
+"From:" = "時間:";
+
+"to" = "〜";
 
 /* Displays/DSController.m:1016 */
 "24-hour time" = "24 時間表示";

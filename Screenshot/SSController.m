@@ -57,7 +57,9 @@ SSStamp (void)
   struct tm tm;
 
   localtime_r (&now, &tm);
-  strftime (buf, sizeof (buf), "%Y-%m-%d at %H.%M.%S", &tm);
+  /* strftime format of the date in a file name */
+  strftime (buf, sizeof (buf),
+            [NSLocalizedString(@"%Y-%m-%d at %H.%M.%S", nil) UTF8String], &tm);
   return [NSString stringWithUTF8String:buf];
 }
 
