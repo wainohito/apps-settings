@@ -1,4 +1,4 @@
-/* Displays/DSConfirmPanel.m:118, Displays/DSController.m:222, Displays/DSController.m:354, Displays/DSController.m:1097 */
+/* Displays/DSConfirmPanel.m:118, Displays/DSController.m:222, Displays/DSController.m:354, Displays/DSController.m:1098 */
 "Displays" = "Displays";
 
 /* Displays/DSConfirmPanel.m:140 */
@@ -22,7 +22,7 @@
 /* Displays/DSController.m:281 */
 "move the display" = "move the display";
 
-/* Displays/DSController.m:292, Displays/DSController.m:1233 */
+/* Displays/DSController.m:292, Displays/DSController.m:1234 */
 "make it the main display" = "make it the main display";
 
 /* Displays/DSController.m:305 */
@@ -169,60 +169,61 @@
 /* Displays/DSController.m:999 */
 "From:" = "From:";
 
+/* Night Shift: From 22:00 to 07:00 — Displays/DSController.m:1008 */
 "to" = "to";
 
-/* Displays/DSController.m:1016 */
+/* Displays/DSController.m:1017 */
 "24-hour time" = "24-hour time";
 
-/* Displays/DSController.m:1021 */
+/* Displays/DSController.m:1022 */
 "Colour temperature:" = "Colour temperature:";
 
-/* Displays/DSController.m:1032 */
+/* Displays/DSController.m:1033 */
 "Less Warm" = "Less Warm";
 
-/* Displays/DSController.m:1033 */
+/* Displays/DSController.m:1034 */
 "More Warm" = "More Warm";
 
-/* Displays/DSController.m:1088 */
+/* Displays/DSController.m:1089 */
 "Only the user logged in at the display can change it." = "Only the user logged in at the display can change it.";
 
-/* Displays/DSController.m:1090 */
+/* Displays/DSController.m:1091 */
 "The display can't do that, so Displays couldn't %@." = "The display can't do that, so Displays couldn't %@.";
 
-/* Displays/DSController.m:1093 */
+/* Displays/DSController.m:1094 */
 "The display was disconnected." = "The display was disconnected.";
 
-/* Displays/DSController.m:1095 */
+/* Displays/DSController.m:1096 */
 "WindowServer couldn't %@ (%s)." = "WindowServer couldn't %@ (%s).";
 
-/* Displays/DSController.m:1121, Displays/DSController.m:1149 */
+/* Displays/DSController.m:1122, Displays/DSController.m:1150 */
 "change the size" = "change the size";
 
-/* Displays/DSController.m:1197 */
+/* Displays/DSController.m:1198 */
 "change the resolution" = "change the resolution";
 
-/* Displays/DSController.m:1217 */
+/* Displays/DSController.m:1218 */
 "change the refresh rate" = "change the refresh rate";
 
-/* Displays/DSController.m:1243, Displays/DSController.m:1273 */
+/* Displays/DSController.m:1244, Displays/DSController.m:1274 */
 "stop mirroring" = "stop mirroring";
 
-/* Displays/DSController.m:1243 */
+/* Displays/DSController.m:1244 */
 "mirror the display" = "mirror the display";
 
-/* Displays/DSController.m:1273 */
+/* Displays/DSController.m:1274 */
 "mirror the displays" = "mirror the displays";
 
-/* Displays/DSController.m:1290 */
+/* Displays/DSController.m:1291 */
 "change which display the picture is made for" = "change which display the picture is made for";
 
-/* Displays/DSController.m:1301 */
+/* Displays/DSController.m:1302 */
 "change Night Shift" = "change Night Shift";
 
-/* Displays/DSController.m:1334 */
+/* Displays/DSController.m:1335 */
 "change Night Shift's schedule" = "change Night Shift's schedule";
 
-/* Displays/DSController.m:1356 */
+/* Displays/DSController.m:1357 */
 "change the colour temperature" = "change the colour temperature";
 
 /* Displays/DSDisplay.m:15 */

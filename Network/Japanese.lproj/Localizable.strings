@@ -70,7 +70,7 @@
 /* Network/NWController.m:632, Network/NWController.m:1009 */
 "Apply" = "適用";
 
-/* Network/NWController.m:633, Network/NWJoinPanel.m:308, Frameworks/NBSettings/NBAuthorizationPanel.m:208, Frameworks/NBSettings/NBAuthorizationPanel.m:277 */
+/* Network/NWController.m:633, Network/NWJoinPanel.m:359, Frameworks/NBSettings/NBAuthorizationPanel.m:208, Frameworks/NBSettings/NBAuthorizationPanel.m:277 */
 "Cancel" = "キャンセル";
 
 /* Network/NWController.m:633 */
@@ -118,7 +118,7 @@
 /* Network/NWController.m:816 */
 "Status:" = "状態:";
 
-/* Network/NWController.m:836, Network/NWJoinPanel.m:208 */
+/* Network/NWController.m:836, Network/NWJoinPanel.m:253 */
 "Network Name:" = "ネットワーク名:";
 
 /* Network/NWController.m:848 */
@@ -298,106 +298,109 @@
 /* Network/NWController.m:1759 */
 "The local host name can have letters, digits and hyphens (not at either end), at most 63." = "ローカルホスト名には英字、数字、ハイフン (両端以外) を 63 文字まで使えます。";
 
-/* Network/NWJoinPanel.m:170 */
+/* Network/NWJoinPanel.m:215 */
 "Join a WLAN Network" = "WLAN ネットワークに接続";
 
-/* Network/NWJoinPanel.m:190 */
+/* Network/NWJoinPanel.m:235 */
 "The WLAN network \"%@\" needs a %@." = "WLAN ネットワーク「%1$@」には%2$@が必要です。";
 
-/* Network/NWJoinPanel.m:193 */
+/* Network/NWJoinPanel.m:238 */
 "user name and password" = "ユーザ名とパスワード";
 
-/* Network/NWJoinPanel.m:194 */
+/* Network/NWJoinPanel.m:239 */
 "password" = "パスワード";
 
-/* Network/NWJoinPanel.m:195 */
+/* Network/NWJoinPanel.m:240 */
 "Type the name of the network to join, and its security." = "接続するネットワークの名前とセキュリティを入力してください。";
 
-/* Network/NWJoinPanel.m:213 */
+/* Network/NWJoinPanel.m:258 */
 "None" = "なし";
 
-/* Network/NWJoinPanel.m:214 */
+/* Network/NWJoinPanel.m:259 */
 "WPA/WPA2/WPA3 Personal" = "WPA/WPA2/WPA3 パーソナル";
 
-/* Network/NWJoinPanel.m:215 */
+/* Network/NWJoinPanel.m:260 */
 "WPA/WPA2 Enterprise" = "WPA/WPA2 エンタープライズ";
 
-/* Network/NWJoinPanel.m:220 */
+/* Network/NWJoinPanel.m:265 */
 "Security:" = "セキュリティ:";
 
-/* Network/NWJoinPanel.m:224, Network/NWJoinPanel.m:252, Frameworks/NBSettings/NBAuthorizationPanel.m:258 */
+/* Network/NWJoinPanel.m:269, Network/NWJoinPanel.m:299, Frameworks/NBSettings/NBAuthorizationPanel.m:258 */
 "Password:" = "パスワード:";
 
-/* Network/NWJoinPanel.m:233 */
+/* Network/NWJoinPanel.m:280 */
 "TLS (certificate)" = "TLS (証明書)";
 
-/* Network/NWJoinPanel.m:237 */
+/* Network/NWJoinPanel.m:284 */
 "Authentication:" = "認証:";
 
-/* Network/NWJoinPanel.m:245 */
+/* Network/NWJoinPanel.m:292 */
 "Inner Authentication:" = "内部認証:";
 
-/* Network/NWJoinPanel.m:249 */
+/* Network/NWJoinPanel.m:296 */
 "User Name:" = "ユーザ名:";
 
-/* Network/NWJoinPanel.m:254 */
+/* Network/NWJoinPanel.m:303 */
 "Sent before the encrypted tunnel starts, instead of the user name. Leave it empty unless the network asks for one." = "暗号化トンネルが始まる前に、ユーザ名の代わりに送られます。ネットワークが求めない限り空欄にします。";
 
-/* Network/NWJoinPanel.m:257 */
+/* Network/NWJoinPanel.m:306 */
 "Outer Identity:" = "外部 ID:";
 
-/* Network/NWJoinPanel.m:259 */
+/* Network/NWJoinPanel.m:308 */
 "The server's certificate must carry this name, or a name ending in it." = "サーバの証明書には、この名前か、この名前で終わる名前が入っている必要があります。";
 
-/* Network/NWJoinPanel.m:261 */
+/* Network/NWJoinPanel.m:310 */
 "Server Name:" = "サーバ名:";
 
-/* Network/NWJoinPanel.m:264 */
+/* Network/NWJoinPanel.m:313 */
 "A PEM file, or hash://server/sha256/<hex> to pin the server's certificate." = "PEM ファイル、またはサーバの証明書を固定する hash://server/sha256/<hex>。";
 
-/* Network/NWJoinPanel.m:266 */
+/* Network/NWJoinPanel.m:315 */
 "CA Certificate:" = "CA 証明書:";
 
-/* Network/NWJoinPanel.m:274 */
+/* Network/NWJoinPanel.m:323 */
 "Don't check the server" = "サーバを確認しない";
 
-/* Network/NWJoinPanel.m:280 */
+/* Network/NWJoinPanel.m:329 */
 "Client Certificate:" = "クライアント証明書:";
 
-/* Network/NWJoinPanel.m:285 */
+/* Network/NWJoinPanel.m:334 */
 "PEM or PKCS#12. It must be readable only by you." = "PEM または PKCS#12。自分だけが読めるファイルにしてください。";
 
-/* Network/NWJoinPanel.m:287 */
+/* Network/NWJoinPanel.m:336 */
 "Private Key:" = "秘密鍵:";
 
-/* Network/NWJoinPanel.m:292 */
+/* Network/NWJoinPanel.m:341 */
 "Key Password:" = "鍵のパスワード:";
 
-/* Network/NWJoinPanel.m:298 */
+/* Network/NWJoinPanel.m:349 */
 "Join" = "接続";
 
-/* Network/NWJoinPanel.m:359 */
+/* Network/NWJoinPanel.m:410 */
 "Choose…" = "選択...";
 
-/* Network/NWJoinPanel.m:505 */
+/* Network/NWJoinPanel.m:424 */
+"Show password" = "パスワードを表示";
+
+/* Network/NWJoinPanel.m:580 */
 "Type the network's name." = "ネットワークの名前を入力してください。";
 
-/* Network/NWJoinPanel.m:508 */
+/* Network/NWJoinPanel.m:583 */
 "A network's name is at most 32 bytes long." = "ネットワーク名は 32 バイトまでです。";
 
-/* Network/NWJoinPanel.m:510 */
+/* Network/NWJoinPanel.m:585 */
 "A WLAN password is 8 to 63 characters long (or 64 hexadecimal digits)." = "WLAN のパスワードは 8 〜 63 文字 (または 16 進数 64 桁) です。";
 
-/* Network/NWJoinPanel.m:514 */
+/* Network/NWJoinPanel.m:589 */
 "Type your user name." = "ユーザ名を入力してください。";
 
-/* Network/NWJoinPanel.m:517 */
+/* Network/NWJoinPanel.m:592 */
 "Type your password." = "パスワードを入力してください。";
 
-/* Network/NWJoinPanel.m:520 */
+/* Network/NWJoinPanel.m:595 */
 "Choose your private key." = "秘密鍵を選んでください。";
 
-/* Network/NWJoinPanel.m:524 */
+/* Network/NWJoinPanel.m:599 */
 "Say how to check the network's server: its name or a CA certificate. (Or choose not to check it, which lets anyone who uses the network's name collect your password.)" = "ネットワークのサーバの確認方法 (名前または CA 証明書) を指定してください。(確認しないこともできますが、その場合、同じネットワーク名を使う誰にでもパスワードを集められてしまいます。)";
 
 /* Frameworks/NBSettings/NBAuthorization.m:168 */

@@ -1254,8 +1254,8 @@ SSStreamEnded (int error, void *context)
       [_thumbnail showMovie:image path:path
                       title:[path lastPathComponent]
                      detail:[NSString stringWithFormat:
-                                        @"Recording, %d:%02d · drag it into "
-                                      @"a document, or click to open",
+                                        NSLocalizedString(@"Recording, %d:%02d · drag it into "
+                                      @"a document, or click to open", nil),
                                       seconds / 60, seconds % 60]];
       return;
     }

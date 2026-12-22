@@ -70,7 +70,7 @@
 /* Network/NWController.m:632, Network/NWController.m:1009 */
 "Apply" = "Apply";
 
-/* Network/NWController.m:633, Network/NWJoinPanel.m:308, Frameworks/NBSettings/NBAuthorizationPanel.m:208, Frameworks/NBSettings/NBAuthorizationPanel.m:277 */
+/* Network/NWController.m:633, Network/NWJoinPanel.m:359, Frameworks/NBSettings/NBAuthorizationPanel.m:208, Frameworks/NBSettings/NBAuthorizationPanel.m:277 */
 "Cancel" = "Cancel";
 
 /* Network/NWController.m:633 */
@@ -118,7 +118,7 @@
 /* Network/NWController.m:816 */
 "Status:" = "Status:";
 
-/* Network/NWController.m:836, Network/NWJoinPanel.m:208 */
+/* Network/NWController.m:836, Network/NWJoinPanel.m:253 */
 "Network Name:" = "Network Name:";
 
 /* Network/NWController.m:848 */
@@ -298,106 +298,109 @@
 /* Network/NWController.m:1759 */
 "The local host name can have letters, digits and hyphens (not at either end), at most 63." = "The local host name can have letters, digits and hyphens (not at either end), at most 63.";
 
-/* Network/NWJoinPanel.m:170 */
+/* Network/NWJoinPanel.m:215 */
 "Join a WLAN Network" = "Join a WLAN Network";
 
-/* Network/NWJoinPanel.m:190 */
+/* Network/NWJoinPanel.m:235 */
 "The WLAN network \"%@\" needs a %@." = "The WLAN network \"%@\" needs a %@.";
 
-/* Network/NWJoinPanel.m:193 */
+/* Network/NWJoinPanel.m:238 */
 "user name and password" = "user name and password";
 
-/* Network/NWJoinPanel.m:194 */
+/* Network/NWJoinPanel.m:239 */
 "password" = "password";
 
-/* Network/NWJoinPanel.m:195 */
+/* Network/NWJoinPanel.m:240 */
 "Type the name of the network to join, and its security." = "Type the name of the network to join, and its security.";
 
-/* Network/NWJoinPanel.m:213 */
+/* Network/NWJoinPanel.m:258 */
 "None" = "None";
 
-/* Network/NWJoinPanel.m:214 */
+/* Network/NWJoinPanel.m:259 */
 "WPA/WPA2/WPA3 Personal" = "WPA/WPA2/WPA3 Personal";
 
-/* Network/NWJoinPanel.m:215 */
+/* Network/NWJoinPanel.m:260 */
 "WPA/WPA2 Enterprise" = "WPA/WPA2 Enterprise";
 
-/* Network/NWJoinPanel.m:220 */
+/* Network/NWJoinPanel.m:265 */
 "Security:" = "Security:";
 
-/* Network/NWJoinPanel.m:224, Network/NWJoinPanel.m:252, Frameworks/NBSettings/NBAuthorizationPanel.m:258 */
+/* Network/NWJoinPanel.m:269, Network/NWJoinPanel.m:299, Frameworks/NBSettings/NBAuthorizationPanel.m:258 */
 "Password:" = "Password:";
 
-/* Network/NWJoinPanel.m:233 */
+/* Network/NWJoinPanel.m:280 */
 "TLS (certificate)" = "TLS (certificate)";
 
-/* Network/NWJoinPanel.m:237 */
+/* Network/NWJoinPanel.m:284 */
 "Authentication:" = "Authentication:";
 
-/* Network/NWJoinPanel.m:245 */
+/* Network/NWJoinPanel.m:292 */
 "Inner Authentication:" = "Inner Authentication:";
 
-/* Network/NWJoinPanel.m:249 */
+/* Network/NWJoinPanel.m:296 */
 "User Name:" = "User Name:";
 
-/* Network/NWJoinPanel.m:254 */
+/* Network/NWJoinPanel.m:303 */
 "Sent before the encrypted tunnel starts, instead of the user name. Leave it empty unless the network asks for one." = "Sent before the encrypted tunnel starts, instead of the user name. Leave it empty unless the network asks for one.";
 
-/* Network/NWJoinPanel.m:257 */
+/* Network/NWJoinPanel.m:306 */
 "Outer Identity:" = "Outer Identity:";
 
-/* Network/NWJoinPanel.m:259 */
+/* Network/NWJoinPanel.m:308 */
 "The server's certificate must carry this name, or a name ending in it." = "The server's certificate must carry this name, or a name ending in it.";
 
-/* Network/NWJoinPanel.m:261 */
+/* Network/NWJoinPanel.m:310 */
 "Server Name:" = "Server Name:";
 
-/* Network/NWJoinPanel.m:264 */
+/* Network/NWJoinPanel.m:313 */
 "A PEM file, or hash://server/sha256/<hex> to pin the server's certificate." = "A PEM file, or hash://server/sha256/<hex> to pin the server's certificate.";
 
-/* Network/NWJoinPanel.m:266 */
+/* Network/NWJoinPanel.m:315 */
 "CA Certificate:" = "CA Certificate:";
 
-/* Network/NWJoinPanel.m:274 */
+/* Network/NWJoinPanel.m:323 */
 "Don't check the server" = "Don't check the server";
 
-/* Network/NWJoinPanel.m:280 */
+/* Network/NWJoinPanel.m:329 */
 "Client Certificate:" = "Client Certificate:";
 
-/* Network/NWJoinPanel.m:285 */
+/* Network/NWJoinPanel.m:334 */
 "PEM or PKCS#12. It must be readable only by you." = "PEM or PKCS#12. It must be readable only by you.";
 
-/* Network/NWJoinPanel.m:287 */
+/* Network/NWJoinPanel.m:336 */
 "Private Key:" = "Private Key:";
 
-/* Network/NWJoinPanel.m:292 */
+/* Network/NWJoinPanel.m:341 */
 "Key Password:" = "Key Password:";
 
-/* Network/NWJoinPanel.m:298 */
+/* Network/NWJoinPanel.m:349 */
 "Join" = "Join";
 
-/* Network/NWJoinPanel.m:359 */
+/* Network/NWJoinPanel.m:410 */
 "Choose…" = "Choose…";
 
-/* Network/NWJoinPanel.m:505 */
+/* Network/NWJoinPanel.m:424 */
+"Show password" = "Show password";
+
+/* Network/NWJoinPanel.m:580 */
 "Type the network's name." = "Type the network's name.";
 
-/* Network/NWJoinPanel.m:508 */
+/* Network/NWJoinPanel.m:583 */
 "A network's name is at most 32 bytes long." = "A network's name is at most 32 bytes long.";
 
-/* Network/NWJoinPanel.m:510 */
+/* Network/NWJoinPanel.m:585 */
 "A WLAN password is 8 to 63 characters long (or 64 hexadecimal digits)." = "A WLAN password is 8 to 63 characters long (or 64 hexadecimal digits).";
 
-/* Network/NWJoinPanel.m:514 */
+/* Network/NWJoinPanel.m:589 */
 "Type your user name." = "Type your user name.";
 
-/* Network/NWJoinPanel.m:517 */
+/* Network/NWJoinPanel.m:592 */
 "Type your password." = "Type your password.";
 
-/* Network/NWJoinPanel.m:520 */
+/* Network/NWJoinPanel.m:595 */
 "Choose your private key." = "Choose your private key.";
 
-/* Network/NWJoinPanel.m:524 */
+/* Network/NWJoinPanel.m:599 */
 "Say how to check the network's server: its name or a CA certificate. (Or choose not to check it, which lets anyone who uses the network's name collect your password.)" = "Say how to check the network's server: its name or a CA certificate. (Or choose not to check it, which lets anyone who uses the network's name collect your password.)";
 
 /* Frameworks/NBSettings/NBAuthorization.m:168 */

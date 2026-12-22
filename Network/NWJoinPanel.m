@@ -421,7 +421,7 @@ SetPasswordShown (NSTextField *field, BOOL shown)
                                initWithFrame:NSMakeRect (0, 0, NWFieldWidth,
                                                          NWSwitchHeight)]);
   [b setButtonType:NSSwitchButton];
-  [b setTitle:@"Show password"];
+  [b setTitle:NSLocalizedString(@"Show password", nil)];
   [b setState:NSOffState];
   [b setTarget:self];
   [b setAction:@selector (showPassword:)];
